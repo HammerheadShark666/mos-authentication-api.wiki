@@ -10,4 +10,4 @@ If the users credentials are valid user, a JSON Web Token (JWT) is returned.
  
 ### Code
 
-The code for **register-user-func** can be found at [code](https://github.com/HammerheadShark666/mos-register-az-function)
+The code for **mos-authenication-api** can be found at [code](https://github.com/HammerheadShark666/mos-authentication-api)
