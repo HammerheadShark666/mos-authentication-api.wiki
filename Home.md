@@ -5,8 +5,8 @@ The Authentication Api provides a login endpoint to authenticate a user.
 If the users credentials are valid user, a JSON Web Token (JWT) is returned.
  
 &nbsp;  
-
-![Authenticate Api](https://github.com/user-attachments/assets/0e981ddf-3935-4586-8d30-e69ddf2db542)
+ 
+![Authenticate Api](https://github.com/user-attachments/assets/45ee9b9c-ef0d-4c73-8225-f0589fa9b3b1)
  
 &nbsp; 
 
