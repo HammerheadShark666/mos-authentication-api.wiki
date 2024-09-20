@@ -18,6 +18,10 @@ The Github repository is integrated with Azure to provide continuous integration
 
 The workflow that carries out the CI/CD also executes a Postman collection of tests on the deployed api.
 
+### User Microservice Database Design
+
+<img src="https://github.com/user-attachments/assets/0d5bb5c0-2e8f-4a68-8b4e-132208e24429" width="20%"/> 
+ 
 ### Code
 
 The code for **mos-authenication-api** can be found at [code](https://github.com/HammerheadShark666/mos-authentication-api)
